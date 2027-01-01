@@ -17,11 +17,11 @@
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SalmanFarsi32&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SalmanFarsi32&show_icons=true&theme=tokyonight)
 
 ### 💻 Top Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SalmanFarsi32&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=SalmanFarsi32&layout=compact&theme=tokyonight)
 
 ---
 ⭐ Thanks for visiting my profile!
